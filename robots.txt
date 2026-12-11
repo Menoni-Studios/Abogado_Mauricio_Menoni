@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abogadomauriciomenoni-production.up.railway.app/sitemap.xml
+Sitemap: https://mauriciomenoniabogado.up.railway.app/sitemap.xml
