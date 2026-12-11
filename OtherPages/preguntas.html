@@ -5,6 +5,9 @@
   <title>Consulta - Abogado Mauricio Menoni</title>
   <meta name="description" content="Hacé tu consulta legal al estudio del abogado Mauricio Menoni en Salto, Uruguay.">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
 
   <style>
     /* Reset and base styles */
@@ -12,8 +15,10 @@
       margin: 0;
       padding: 0;
       height: 100%;
-      font-family: 'Roboto', sans-serif;
-      background-color: #f4f4f4;
+      font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+      background: radial-gradient(1100px 600px at 85% -10%, rgba(212,175,55,0.14), transparent 60%), linear-gradient(180deg, #0B0C3F 0%, #07082E 100%);
+      background-attachment: fixed;
+      color: #ECE5D3;
     }
 
     .container {
@@ -23,7 +28,9 @@
       justify-content: center;
       align-items: center;
       padding: 40px 20px;
-      background-color: #0B0C3F;
+      background: transparent;
+      position: relative;
+      z-index: 1;
     }
 
     iframe {
@@ -32,13 +39,14 @@
       height: 900px;
       border: none;
       border-radius: 8px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      box-shadow: 0 18px 45px rgba(0,0,0,0.45);
+      border: 1px solid rgba(212,175,55,0.35);
       background-color: white;
     }
 
     .button {
       margin-top: 30px;
-      background-color: burlywood;
+      background-color: #D4AF37;
       color: black;
       padding: 12px 24px;
       font-size: 1rem;
@@ -51,7 +59,7 @@
     }
 
     .button:hover {
-      background-color: bisque;
+      background-color: #E8C96A;
     }
 
     @media (max-width: 768px) {
@@ -71,6 +79,7 @@
   </style>
 </head>
 <body>
+  <canvas id="bg-canvas" aria-hidden="true" style="position:fixed; inset:0; z-index:0; pointer-events:none;"></canvas>
 
   <div class="container">
     <img src="./contact.png" alt="Consulta legal" class="form-header" style="width:800px; max-width:100%; height:auto; border-radius: 8px; margin-bottom: 20px;">
@@ -83,6 +92,7 @@
     <a href="../index.html" class="button" style="font-family: Time New Roman;">INICIO</a>
   </div>
 
+  <script src="../background.js?v=1"></script>
 </body>
 </html>
 
